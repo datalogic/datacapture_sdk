@@ -1,6 +1,6 @@
-# Datalogic Android SDK — Design Document (v2.4.10)
+# Datalogic Android SDK — Design Document (v2.4.11)
 
-**Last Saved:** 17/08/2026
+**Last Saved:** 17/12/2026
 
 ---
 
